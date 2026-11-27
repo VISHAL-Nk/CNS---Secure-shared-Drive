@@ -1,0 +1,60 @@
+{
+ "ids": {
+  "score": {
+   "malicious": 59,
+   "benign": 36,
+   "TP": 49,
+   "FN": 10,
+   "FP": 0,
+   "TN": 36,
+   "detection_rate": 0.8305084745762712,
+   "prevention_rate": 0.3050847457627119,
+   "false_positive_rate": 0.0,
+   "precision": 1.0,
+   "accuracy": 0.8947368421052632
+  },
+  "alerts": {
+   "SIG-TRAV": 9,
+   "SIG-PROBE": 9,
+   "SIG-SQLI": 12,
+   "SIG-XSS": 2,
+   "SIG-CMDI": 3,
+   "SIG-UA": 4,
+   "BEH-SCAN": 6,
+   "BEH-BRUTE": 1,
+   "BEH-STUFF": 1,
+   "BEH-FLOOD": 14,
+   "ANOM-ENUM": 4,
+   "ANOM-BULK": 1
+  }
+ },
+ "ips": {
+  "score": {
+   "malicious": 59,
+   "benign": 36,
+   "TP": 49,
+   "FN": 10,
+   "FP": 0,
+   "TN": 36,
+   "detection_rate": 0.8305084745762712,
+   "prevention_rate": 0.7796610169491526,
+   "false_positive_rate": 0.0,
+   "precision": 1.0,
+   "accuracy": 0.8947368421052632
+  },
+  "alerts": {
+   "SIG-TRAV": 9,
+   "SIG-PROBE": 9,
+   "SIG-SQLI": 12,
+   "SIG-XSS": 2,
+   "SIG-CMDI": 3,
+   "SIG-UA": 4,
+   "BEH-SCAN": 2,
+   "BEH-BRUTE": 1,
+   "BEH-STUFF": 1,
+   "BEH-FLOOD": 1,
+   "ANOM-ENUM": 1,
+   "ANOM-BULK": 1
+  }
+ }
+}

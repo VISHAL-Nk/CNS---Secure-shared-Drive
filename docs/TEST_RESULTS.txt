@@ -1,0 +1,4 @@
+pytest -q -W ignore
+169 passed (131 application tests + 38 network-perimeter tests: TLS/PKI, firewall, IDS/IPS, backend bypass, management API)
+
+Attack lab: see docs/ATTACK_LAB_RESULTS.md

@@ -1,7 +1,7 @@
 """Simulate an attacker with direct access to the server's files (for the viva demo).
 
     python scripts/tamper_demo.py log        # flip a DENY entry to ALLOW in the audit table
-    python scripts/tamper_demo.py blob 4     # corrupt one byte of file #4's ciphertext
+    python scripts/tamper_demo.py blob 5     # corrupt one byte of file #5 (Syllabus.txt) ciphertext
     python scripts/tamper_demo.py restore    # undo whatever the two commands above changed
 
 Then, as faculty1:  Audit Log -> "Verify chain"   or   open / verify the corrupted file.
